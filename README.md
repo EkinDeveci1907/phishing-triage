@@ -1,5 +1,7 @@
 # Phishing Triage for Security Awareness
 
+[![tests](https://github.com/EkinDeveci1907/phishing-triage/actions/workflows/tests.yml/badge.svg)](https://github.com/EkinDeveci1907/phishing-triage/actions/workflows/tests.yml)
+
 A Python tool that reads a `.eml` email file and gives back a verdict an ordinary employee can act on: **Phishing**, **Suspicious** or **Likely safe**, a score from 0 to 100, the reasons in plain English, and a short paragraph saying what to do and what not to do. It runs on one email or a whole folder, fully offline.
 
 > **All emails in this repo are SYNTHETIC / MOCK.** The 20 samples in `samples/`, the test fixtures and the model's training mail were all made up for this project. No real inbox was read and no real email was used. Brand names (Microsoft, PayPal, Canada Post, ...) appear because phishing imitates real brands, but every sample is marked SYNTHETIC in an `X-Synthetic` header and in its first line, and its attachments are a few bytes of placeholder text, not real files. Outside IP addresses come from the documentation ranges (RFC 5737).
